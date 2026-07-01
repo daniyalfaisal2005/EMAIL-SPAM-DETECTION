@@ -190,7 +190,7 @@ MIT License - Feel free to use for educational purposes
 
 ## Author
 
-[Your Name]  
+Daniyal Faisal
 Graph Theory Semester Project  
 December 2025
 
